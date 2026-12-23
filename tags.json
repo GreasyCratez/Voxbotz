@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "voxbotz",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": [
+    "vocoder",
+    "vocal",
+    "choir",
+    "polyphonic",
+    "talkbox",
+    "circuit-bent"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

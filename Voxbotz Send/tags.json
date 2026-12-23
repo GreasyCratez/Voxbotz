@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "voxbotz-send",
+  "kind": "effect",
+  "style": "utility",
+  "family": "Utility",
+  "tags": [
+    "vocoder",
+    "routing"
+  ],
+  "clap": [
+    "audio-effect",
+    "utility",
+    "stereo"
+  ],
+  "vst3": "Fx|Tools"
+}

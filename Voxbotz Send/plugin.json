@@ -1,0 +1,47 @@
+{
+  "name": "Voxbotz Send",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "VxSd",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Vox Send",
+  "knobs": [
+    {
+      "parameter": 0,
+      "label": "Level"
+    },
+    {
+      "parameter": 1,
+      "label": "Low Cut"
+    },
+    {
+      "parameter": 2,
+      "label": "Squeeze"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 3,
+      "label": "Send To"
+    },
+    {
+      "parameter": 4,
+      "label": "Thru"
+    },
+    {
+      "parameter": 5,
+      "label": "Send"
+    }
+  ],
+  "file32": "VST/voxbotz-send-arm32.so",
+  "file64": "VST/voxbotz-send-arm64.so",
+  "description": "Feeds the track it is inserted on into the Voxbotz robot, as the voice that speaks or as the synth the words open.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT",
+  "sdk-version": "1.2"
+}

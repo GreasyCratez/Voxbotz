@@ -1,0 +1,17 @@
+{
+  "id": "voxbotz-send",
+  "name": "Voxbotz Send",
+  "author": "GreasyCratez",
+  "repo": "GreasyCratez/Voxbotz",
+  "license": "MIT",
+  "kind": "effect",
+  "summary": "Writes a small shared-memory file in /dev/shm or /tmp. Companion to the Voxbotz vocoder synth and only useful with it: sends this track's audio to Voxbotz, as the voice that speaks or as the synth the words open. Level, low cut, squeeze, target lane, Thru and Send.",
+  "style": "utility",
+  "tags": [
+    "vocoder",
+    "routing"
+  ],
+  "min_os": "3.10.1",
+  "screenshot": "https://raw.githubusercontent.com/GreasyCratez/Voxbotz/voxbotz-send-v0.1.0/docs/screenshots/voxbotz-send.png",
+  "asset_pattern": "Voxbotz-Send-*-mpc-armv7.zip"
+}

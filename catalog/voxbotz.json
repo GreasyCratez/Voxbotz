@@ -1,0 +1,21 @@
+{
+  "id": "voxbotz",
+  "name": "Voxbotz",
+  "author": "GreasyCratez",
+  "repo": "GreasyCratez/Voxbotz",
+  "license": "MIT",
+  "kind": "instrument",
+  "summary": "A talking robot: a 24-band vocoder synth that needs no microphone. Build a sentence from 97 words and every key speaks the next one. Four voices side by side (vocoder, choir, talk box, speech computer), band patching, takes of a live voice, chord keys, ensemble, echo, reverb and a BENT page. Voxbotz Send feeds any track in. 80 programs.",
+  "style": "polysynth",
+  "tags": [
+    "vocoder",
+    "vocal",
+    "choir",
+    "polyphonic",
+    "talkbox",
+    "circuit-bent"
+  ],
+  "min_os": "3.10.1",
+  "screenshot": "https://raw.githubusercontent.com/GreasyCratez/Voxbotz/voxbotz-v0.1.0/docs/screenshots/voxbotz.png",
+  "asset_pattern": "Voxbotz-[0-9]*-mpc-armv7.zip"
+}

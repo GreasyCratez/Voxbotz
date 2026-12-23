@@ -1,0 +1,18 @@
+{
+  "name": "Voxbotz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Vxbz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/voxbotz-arm32.so",
+  "file64": "VST/voxbotz-arm64.so",
+  "description": "A talking robot: a 24-band vocoder synth that needs no microphone. Build a sentence from ninety-seven words on eight knobs and every key you play speaks the next one; or put the insert Voxbotz Send on any track and that track becomes the voice, or the synth the voice opens. Four robots in parallel (vocoder, choir, talk box, speech computer), band patching, freeze and stutter in time, frequency shifter, pitch follow, takes you record from the live voice, one-key chords, ensemble, phaser, echo, reverb and a BENT page.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
